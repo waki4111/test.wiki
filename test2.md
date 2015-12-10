@@ -34,6 +34,7 @@
 * リクエストURL
  - https://api.mediaarts-db.jp/manga/v1/results_books
 * リクエストパラメータ
+ - 
 |パラメータ名|必須|説明|
 |:--|:--|:--|
 |keywords|-|検索するキーワードを指定。最大でxxxxバイトまで指定。|
